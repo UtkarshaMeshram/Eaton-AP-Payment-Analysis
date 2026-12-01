@@ -1,0 +1,6 @@
+target,grain,source,rows_in,loaded,rejected
+fact_invoice,one ERP invoice / credit memo,ap_invoices_sap + ap_invoices_oracle,3023,2988,35
+fact_payment,one payment line,ap_payments,2585,2570,15
+dim_vendor,one vendor_id,vendor_master,162,162,0
+dim_company,one company_code,company_codes,10,10,0
+dim_fx_rate,one currency x month,fx_rates,72,72,1
